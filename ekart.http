@@ -1,0 +1,6 @@
+@ekart_HostAddress = http://localhost:5137
+
+GET {{ekart_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
